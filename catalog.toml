@@ -1,6 +1,6 @@
 format = 1
-sequence = 4
-expires = 2027-06-13
+sequence = 6
+expires = 2027-06-18
 
 [[module]]
 id = "inventory"
@@ -29,3 +29,14 @@ installer = "npm-tarball"
 source = "https://github.com/bbnet90/todo-cli/releases/download/v1.2.0/todo-cli-1.2.0.tgz"
 sha256 = "ba5c188fb3ec1a9c72950a6babc52e5d7573ad2f73785976f432e369f618bcc1"
 executable = "todo"
+
+[[module]]
+id = "cleaner"
+title = "Süpürge"
+description = "Güvenli disk temizliği: geri kazanılabilir alan ve silinebilir öğeler."
+kind = "command"
+installer = "pip-wheel"
+source = "https://github.com/bbnet90/cleaner/releases/download/0.1.0/supurge-0.1.0-py3-none-any.whl"
+sha256 = "1163e997017b78c9646967b0578b56a6da445d23b3011a109299dfabbc0103ec"
+executable = "supurge"
+featured = false
