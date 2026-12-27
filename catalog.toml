@@ -1,5 +1,5 @@
 format = 1
-sequence = 7
+sequence = 8
 expires = 2027-06-25
 
 [[module]]
@@ -36,8 +36,8 @@ title = "Süpürge"
 description = "Güvenli disk temizliği: geri kazanılabilir alan ve silinebilir öğeler."
 kind = "command"
 installer = "pip-wheel"
-source = "https://github.com/bbnet90/cleaner/releases/download/0.1.0/supurge-0.1.0-py3-none-any.whl"
-sha256 = "1163e997017b78c9646967b0578b56a6da445d23b3011a109299dfabbc0103ec"
+source = "https://github.com/bbnet90/cleaner/releases/download/0.1.1/supurge-0.1.1-py3-none-any.whl"
+sha256 = "11ec54182f364c798193335013a9a6568ab47f35c2122ecc31ee4e971e0032bc"
 executable = "supurge"
 featured = false
 
