@@ -1,6 +1,6 @@
 format = 1
-sequence = 6
-expires = 2027-06-18
+sequence = 7
+expires = 2027-06-25
 
 [[module]]
 id = "inventory"
@@ -40,3 +40,11 @@ source = "https://github.com/bbnet90/cleaner/releases/download/0.1.0/supurge-0.1
 sha256 = "1163e997017b78c9646967b0578b56a6da445d23b3011a109299dfabbc0103ec"
 executable = "supurge"
 featured = false
+
+[[module]]
+id = "water"
+title = "Su Takibi"
+description = "Bugün içilen suyu sayar (örnek modül)."
+kind = "manifest"
+source = "git+https://github.com/bbnet90/water-tracker"
+ref = "88a65c7aa46c66d5c9cc94fee8b2ad1e0786263e"
