@@ -1,6 +1,6 @@
 format = 1
-sequence = 10
-expires = 2027-06-26
+sequence = 11
+expires = 2027-06-27
 
 [[module]]
 id = "inventory"
@@ -48,3 +48,11 @@ description = "Bugün içilen suyu sayar (örnek modül)."
 kind = "manifest"
 source = "git+https://github.com/bbnet90/water-tracker"
 ref = "88a65c7aa46c66d5c9cc94fee8b2ad1e0786263e"
+
+[[module]]
+id = "incursion"
+title = "Incursion"
+description = "Tasarım ve çizim: afiş, gönderi, sunum, fotoğraf düzenleme."
+kind = "manifest"
+source = "git+https://github.com/bbnet90/incursion"
+ref = "04714e584746a5da8bf0e9d03a9cafdf27a1bf13"
