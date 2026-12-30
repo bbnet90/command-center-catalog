@@ -1,6 +1,12 @@
 format = 1
-sequence = 14
+sequence = 15
 expires = 2027-06-28
+
+# The Command Center release offered in the module list.
+[app]
+version = "0.4.3"
+ref = "6a77adec500a391d2c8f361952e0b2fcfb2266bd"
+size = 355884
 
 [[module]]
 id = "inventory"
