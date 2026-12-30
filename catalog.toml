@@ -1,5 +1,5 @@
 format = 1
-sequence = 13
+sequence = 14
 expires = 2027-06-28
 
 [[module]]
@@ -10,6 +10,7 @@ kind = "panel"
 source = "git+https://github.com/bbnet90/home-inventory"
 ref = "c6781edf913a1c62aa66d455baf332e5bbfab0ff"
 featured = true
+size = 31744
 
 [[module]]
 id = "budget"
@@ -19,6 +20,7 @@ kind = "panel"
 source = "git+https://github.com/bbnet90/budget-stream"
 ref = "11a5aa1b0d90ce8c15e4d21366dd852798cf1979"
 featured = true
+size = 50176
 
 [[module]]
 id = "todo"
@@ -29,6 +31,7 @@ installer = "npm-tarball"
 source = "https://github.com/bbnet90/todo-cli/releases/download/v1.2.1/todo-cli-1.2.1.tgz"
 sha256 = "88b294f998e34012e3ce2ed15a809ae118c1bcce8d34fdd263cbf1b3b468979d"
 executable = "todo"
+size = 16058
 
 [[module]]
 id = "cleaner"
@@ -40,6 +43,7 @@ source = "https://github.com/bbnet90/cleaner/releases/download/0.1.1/supurge-0.1
 sha256 = "11ec54182f364c798193335013a9a6568ab47f35c2122ecc31ee4e971e0032bc"
 executable = "supurge"
 featured = false
+size = 50646
 
 [[module]]
 id = "water"
@@ -48,6 +52,7 @@ description = "Bugün içilen suyu sayar (örnek modül)."
 kind = "manifest"
 source = "git+https://github.com/bbnet90/water-tracker"
 ref = "49a5179c72bdab2149a1e0ee69a564f2cd6c1a2f"
+size = 3072
 
 [[module]]
 id = "incursion"
@@ -56,6 +61,8 @@ description = "Tasarım ve çizim: afiş, gönderi, sunum, fotoğraf düzenleme.
 kind = "manifest"
 source = "git+https://github.com/bbnet90/incursion"
 ref = "16f90055aa349286da4a73a0b44d258beb4081cb"
+size = 45930215
+unsupported = ["android"]
 
 [[module]]
 id = "vidiem"
@@ -64,3 +71,5 @@ description = "Video düzenleyici: kesme, altyazı, müzik, geçiş ve efektler 
 kind = "manifest"
 source = "git+https://github.com/bbnet90/vidiem"
 ref = "38c2f6669dca9feb4be9ac22c7d18fb065d28ac0"
+size = 84247575
+unsupported = ["android"]
