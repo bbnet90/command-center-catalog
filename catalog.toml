@@ -1,5 +1,5 @@
 format = 1
-sequence = 12
+sequence = 13
 expires = 2027-06-28
 
 [[module]]
@@ -63,4 +63,4 @@ title = "ViDiem"
 description = "Video düzenleyici: kesme, altyazı, müzik, geçiş ve efektler (Linux)."
 kind = "manifest"
 source = "git+https://github.com/bbnet90/vidiem"
-ref = "c3a6de88a8c7531e0bff33a04a425eb27dd54426"
+ref = "38c2f6669dca9feb4be9ac22c7d18fb065d28ac0"
